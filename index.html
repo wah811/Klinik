@@ -144,7 +144,7 @@
         <!-- Logo -->
         <div class="flex items-center gap-3">
           <div>
-            <img src="../img/logo.png" class="h-11 w-auto object-contain" alt="Logo">
+            <img src="img/logo.png" class="h-11 w-auto object-contain" alt="Logo">
           </div>
         </div>
         <!-- Desktop Nav -->
@@ -173,7 +173,6 @@
   </nav>
 
   <!-- ══════════════════════ HERO ══════════════════════ -->
-  <!-- Ditambahkan padding-bottom (pb-24) agar konten tidak tertutup teks scroll -->
   <section id="hero" class="relative min-h-screen flex items-center overflow-hidden pb-24 sm:pb-0">
     <!-- Background -->
     <div class="absolute inset-0 bg-pattern"></div>
@@ -262,12 +261,18 @@
       </div>
     </div>
 
-    <!-- PERBAIKAN 1: Scroll down dipindah ke dalam relative container hero utama -->
-    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 bounce w-full z-10">
-      <p class="text-green-300 text-xs font-medium bg-hijau-900/50 px-3 py-1 rounded-full backdrop-blur-sm sm:bg-transparent">Scroll ke bawah</p>
-      <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
-      </svg>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-10">
+      
+      <!-- BUNGKUSAN DALAM: Hanya untuk Animasi Bounce -->
+      <div class="flex flex-col items-center gap-1 bounce">
+        <p class="text-green-300 text-xs font-medium bg-hijau-900/50 px-3 py-1 rounded-full backdrop-blur-sm sm:bg-transparent">
+          Scroll ke bawah
+        </p>
+        <svg class="w-5 h-5 text-green-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </div>
+
     </div>
   </section>
 
@@ -281,7 +286,6 @@
             <p class="font-arabic text-3xl sm:text-4xl text-emas mb-4">وَإِذَا مَرِضْتُ فَهُوَ يَشْفِيْنِ</p>
             <p class="text-green-200 text-xs sm:text-sm italic mb-6">"Dan apabila aku sakit, Dialah yang menyembuhkanku." <br> QS. Asy-Syu'ara: 80</p>
             
-            <!-- PERBAIKAN 2: Teks Sampang dikecilkan untuk mobile agar tidak meluber -->
             <div class="grid grid-cols-2 gap-3 sm:gap-4 mt-6">
               <div class="bg-white/10 rounded-2xl p-3 sm:p-4 border border-white/20 flex flex-col justify-center">
                 <p class="text-2xl sm:text-3xl font-bold text-emas">2022</p>
@@ -482,12 +486,12 @@
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center">
           <div class="p-4 rounded-2xl bg-white/10">
             <p class="font-bold text-emas mb-1 text-sm sm:text-base">Senin – Jumat</p>
-            <p class="text-white text-xl sm:text-2xl font-bold">08.00 – 16.00</p>
+            <p class="text-white text-xl sm:text-2xl font-bold">24 Jam</p>
             <p class="text-green-300 text-xs sm:text-sm mt-1">Semua Poli Buka</p>
           </div>
           <div class="p-4 rounded-2xl bg-white/10">
             <p class="font-bold text-emas mb-1 text-sm sm:text-base">Sabtu</p>
-            <p class="text-white text-xl sm:text-2xl font-bold">08.00 – 13.00</p>
+            <p class="text-white text-xl sm:text-2xl font-bold">24 Jam</p>
             <p class="text-green-300 text-xs sm:text-sm mt-1">Semua Poli Buka</p>
           </div>
           <div class="p-4 rounded-2xl bg-white/10">
@@ -562,18 +566,16 @@
   </section>
 
   <!-- ══════════════════════ FOOTER ══════════════════════ -->
-  <!-- PERBAIKAN 3: Padding bottom (pb-28) ditambahkan agar footer teks tidak terhalang floating button WhatsApp -->
   <footer class="bg-hijau-900 text-white pt-14 pb-28 sm:pb-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <!-- PERBAIKAN 3: Memaksa grid menjadi 1 kolom (grid-cols-1) pada mobile agar tertata rapi dari atas ke bawah -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
         
         <!-- Brand -->
         <div class="col-span-1 sm:col-span-2 lg:col-span-1">
           <div class="flex items-center gap-3 mb-4">
             <div>
-              <img src="../img/logo.png" class="h-11 w-auto object-contain" alt="Logo">
+              <img src="img/logo.png" class="h-11 w-auto object-contain" alt="Logo">
             </div>
           </div>
           <p class="text-green-300 text-sm leading-relaxed mb-4">Melayani dengan ikhlas, mengobati dengan profesional, menyembuhkan atas izin Allah SWT.</p>
